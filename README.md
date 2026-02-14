@@ -107,7 +107,9 @@ npm install
 npm start
 
 🧪 Testes
+
 Execute a suite de testes para verificar todas as funcionalidades:
+
 npm test
 
 ## Os testes verificam:
