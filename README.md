@@ -16,6 +16,7 @@ Este é um sistema completo de gerenciamento de biblioteca desenvolvido em Node.
 O sistema utiliza 5 coleções principais que se relacionam entre si:
 
 Javascript
+
 📁 library_system
  ├── 📄 authors        // Autores dos livros
  ├── 📄 books          // Livros (referencia authors e categories)
@@ -24,6 +25,7 @@ Javascript
  └── 📄 loans          // Empréstimos (referencia books e members)
  
 🔗 Relacionamentos
+
 books → authors: Um livro pertence a um autor (1:N)
 
 books → categories: Um livro pode ter múltiplas categorias (N:N)
@@ -36,6 +38,7 @@ members → loans: Um membro pode ter múltiplos empréstimos (1:N)
 
 ✨ Funcionalidades
 📖 Gerenciamento de Livros
+
 Cadastro completo de livros com ISBN, título, descrição, ano
 
 Busca por título com texto completo (text search)
@@ -95,7 +98,7 @@ NPM ou Yarn
 
 🚀 Instalação e Execução
 1. Clone o repositório
-git clone https://github.com/
+git clone https://github.com/Polyalves2/atividade-BD-avancado.git
 
 2. Instale as dependências
 npm install
@@ -107,7 +110,7 @@ npm start
 Execute a suite de testes para verificar todas as funcionalidades:
 npm test
 
-Os testes verificam:
+## Os testes verificam:
 
 Conexão com o banco de dados
 
