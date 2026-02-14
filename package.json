@@ -1,0 +1,16 @@
+{
+  "name": "mongodb-library-system",
+  "version": "1.0.0",
+  "description": "Sistema de biblioteca com MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "mongodb": "^5.0.0",
+    "dotenv": "^16.0.0",
+    "chalk": "^4.1.2",
+    "readline-sync": "^1.4.10"
+  }
+}
